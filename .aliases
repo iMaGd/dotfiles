@@ -51,6 +51,7 @@ alias size='du -sh '
 alias sizes='du -sh --max-depth=1 '
 alias duu='du -sh ./* | sort -rh | head -n 10'
 alias dff='df -xh '
+alias tarit="tar -cvzpf ./archive.tar.gz --dereference --warning=no-file-changed --ignore-failed-read --exclude='**/node_modules/*' ./"
 
 alias hosts="sudo nano /etc/hosts"
 
@@ -175,6 +176,7 @@ alias uuid="uuidgen | tr '[:upper:]' '[:lower:]'"
 alias pass="openssl rand -base64 64 | tr -dc 'A-Za-z0-9@#\$' | head -c \$((14 + RANDOM % 9)); echo"
 alias passgen="openssl rand -base64 64 | tr -dc 'A-Za-z0-9@#\$' | head -c \$((14 + RANDOM % 9)); echo"
 alias keygen="ssh-keygen -t ed25519 -C \"email@example.com\" -f custom_key_name"
+alias hexgen="openssl rand -hex 32"
 
 # git alises ------------------------------------------------------------
 alias gs="git status"
