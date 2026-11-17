@@ -37,13 +37,12 @@ brew install gnupg
 # Install more recent versions of some macOS tools.
 brew install vim --with-override-system-vi
 brew install grep
-brew install openssh
+brew install openssh openssl
 brew install screen
 brew install mkcert nss
 brew install gmp
 
-# Catalina required libraries
-# brew install openldap libiconv
+brew install tree rename
 
 # =============================================
 
@@ -51,15 +50,13 @@ brew install gmp
 brew install --cask alfred
 
 # libraries to manipulate media
-brew install imagemagick --with-webp
-brew install ffmpeg tree rename
-
+brew install ffmpeg vhs ttyd
 
 # Add a public key to a remote machine authorized_keys file
 brew install ssh-copy-id sshpass
 
 # RAR Archiver
-brew install --cask rar keka
+brew install --cask rar
 brew install zip unzip
 
 # Install Network tools
