@@ -51,7 +51,7 @@ alias size='du -sh '
 alias sizes='du -sh --max-depth=1 '
 alias duu='du -sh ./* | sort -rh | head -n 10'
 alias dff='df -xh '
-alias tarit="tar -cvzpf ./archive.tar.gz --dereference --warning=no-file-changed --ignore-failed-read --exclude='**/node_modules/*' ./"
+alias tarit="tar -cvzpf ./app.tar.gz --dereference --warning=no-file-changed --ignore-failed-read --exclude='**/node_modules/*' ./"
 
 alias hosts="sudo nano /etc/hosts"
 
