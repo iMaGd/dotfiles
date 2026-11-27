@@ -173,9 +173,10 @@ command -v npm > /dev/null && alias npme="npm --registry http://registry.npmjs.e
 
 # Generate a lowercase UUID
 alias uuid="uuidgen | tr '[:upper:]' '[:lower:]'"
-alias pass="openssl rand -base64 64 | tr -dc 'A-Za-z0-9@#\$' | head -c \$((14 + RANDOM % 9)); echo"
-alias passgen="openssl rand -base64 64 | tr -dc 'A-Za-z0-9@#\$' | head -c \$((14 + RANDOM % 9)); echo"
-alias keygen="ssh-keygen -t ed25519 -C \"email@example.com\" -f custom_key_name"
+alias pass="openssl rand -base64 64 | tr -dc 'A-Za-z0-9@#\$' | head -c \$((20 + RANDOM % 9)); echo"
+alias passgen='while p=$(openssl rand 256 | LC_ALL=C tr -dc "A-Za-z0-9@#$%" | head -c $((20 + RANDOM % 9))); do [[ ${#p} -ge 18 && "$p" =~ [@#$%] ]] && echo "$p" && break; done'
+alias keygen="ssh-keygen -t ed25519 -C \"github-deploy-project_code\" -f ~/.ssh/minted/project_code_deploy"
+alias keyscan="ssh-keyscan 1.1.1.1"
 alias hexgen="openssl rand -hex 32"
 
 # git alises ------------------------------------------------------------
