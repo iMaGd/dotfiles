@@ -52,6 +52,7 @@ alias sizes='du -sh --max-depth=1 '
 alias duu='du -sh ./* | sort -rh | head -n 10'
 alias dff='df -xh '
 alias dush='sudo du -xh --max-depth=5 / 2>/dev/null | sort -hr | head -n 10'
+alias bigfiles="sudo find / -xdev -type f -printf '%k\t%p\n' 2>/dev/null | sort -nr | head -n 10 | numfmt --field=1 --from-unit=1024 --to=iec"
 alias tarit="tar -cvzpf ./app.tar.gz --dereference --warning=no-file-changed --ignore-failed-read --exclude='**/node_modules/*' ./"
 
 alias hosts="sudo nano /etc/hosts"
